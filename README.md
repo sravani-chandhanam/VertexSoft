@@ -2,6 +2,8 @@
 
 A cutting-edge, futuristic website for VertexSoft, a premium AI and software solutions company. Built with React, Vite, Tailwind CSS, and Framer Motion.
 
+**Live Demo:** https://sravani-chandhanam.github.io/VertexSoft/
+
 ## 🚀 Features
 
 - **Modern Dark Theme** - Sleek, professional dark interface with glassmorphism design
